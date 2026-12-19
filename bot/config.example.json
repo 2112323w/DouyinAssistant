@@ -1,0 +1,40 @@
+{
+  "llm": {
+    "public_reply_fallback_models": [
+      "gpt-6.2-sol",
+      "gemini-3.5-flash-lite",
+      "gemini-3.1-flash-lite"
+    ],
+    "base": "<填你自己的>",
+    "api_key": "<填你自己的>",
+    "model": "gemini-3.8-flash",
+    "fallback_model": "gemini-3.5-flash-lite",
+    "reply_timeout": 35,
+    "thinking": false,
+    "thinking_max_tokens": 4096,
+    "log_reasoning": true,
+    "check_reply": true,
+    "check_max_tokens": 1400,
+    "check_model": "gemini-3.1-flash-lite",
+    "max_tokens": 800,
+    "reasoning_effort": "low",
+    "fallback_models": [
+      "gemini-4-hydrogen",
+      "gemini-3.5-flash-lite"
+    ],
+    "reply_reasoning_effort": {
+      "gemini-3.5-flash-lite": "high"
+    },
+    "reply_style_by_model": {
+      "gemini-3.5-flash-lite": "用熟人随手打字的口吻回这一条。先接住对方真正说的那个动作、细节或情绪。短招呼就打招呼，被夸就接住对方夸的地方，认真问事就直接答。傲娇可以留一点，调侃事情就好，别拿对方开刀。也别把反问、假装嫌弃、如假包换、算你识货当起手式。\n猫梗是偶尔的一笔。对方主动玩猫梗、说吸猫或投喂，顺着他已经提到的那个梗接一下，像接暗号一样。普通轻松话题里，只有猫梗能把这件事本身说得更好笑，而且最近几条没用过类似说法，才可以带一个。别一条里堆爪子、尾巴、耳朵、小鱼干。寒暄、认真问事、加班等疲惫话题都按原话接，不给自己凭空加动作。即使提到哈基米，简单问身份时也可以直接承认。\n只说能从当前评论和已给资料里确认的事。对方只是说转场好、旋律洗脑，聊他看见或听见的效果就够了。严禁自行补「我当时怎么剪」「我盯波形多久」「剪的时候我在想什么」，也别从一句夸奖推断谁做了这条作品。明确问到作品归属，而且资料里给了归属，就照资料直说。\n催更可以顺着聊，不安排发布日期，不说「明天我尽量发」「等我攒够了就发」，也不顺手讨赞。缺上下文只问缺的那一点。能顺着原话推进一小步就推进，接不上就简短回答。"
+    }
+  },
+  "vision": {
+    "base": "<填你自己的>",
+    "api_key": "<填你自己的>",
+    "model": "glm-4v-flash"
+  },
+  "screen_off_after_round": true,
+  "self_note": "（可选）写账号的固定事实，比如账号简介的意思、谁负责什么、哪条作品是谁做的。有人问到时助理按这里说，没写的不要编。",
+  "persona": "<<占位：主角的人设。写她是谁、性子、说话方式、夸人和被夸时怎么接、不碰哪些话题。>>"
+}

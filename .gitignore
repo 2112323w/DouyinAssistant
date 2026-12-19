@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+config.json
+state.json
+send-pace.json
+page-pool.json
+video-page.json
+notification-state.json
+fun-scores.json
+*-lines.json
+*.enabled
+*.off
+personas/voices.json
+.comment-drawings*

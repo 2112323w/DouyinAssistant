@@ -1,0 +1,10 @@
+{
+ "chatgpt": {
+  "voice": "<你在 Breeze 生成的音色编号>",
+  "instruction": "专业、平稳、有礼貌，像在认真宣读一份简短说明。语速中等均匀，句尾平稳收住，讲到限定条件时略微放慢。一本正经，不撒娇，不夸张。"
+ },
+ "claude": {
+  "voice": "<你在 Breeze 生成的音色编号>",
+  "instruction": "Calm, flat and a little distant, at a normal conversational pace. Short crisp endings, very small pitch changes. Deadpan, with a trace of quiet warmth. Not breathy, not bubbly, not like a narrator."
+ }
+}
